@@ -1,0 +1,110 @@
+{
+  "item": {
+    "id": "979860408480",
+    "restype": "watchface",
+    "name": "小宠樱桃",
+    "description": "小宠校园一天发生的趣事很多，恰好今天小宠正在洗樱桃。突然！脚底一滑。。。 后来这张照片被打印出来收藏进了手册了，真算是一份难忘的回忆呀。如果你也喜欢小宠，不妨多多体验小宠校园吧！更多精彩的故事正在发生。",
+    "preview": [
+      "media/download.png",
+      "media/预览.png"
+    ],
+    "icon": "media/download.png",
+    "cover": "media/download.png",
+    "author": [
+      {
+        "name": "Fan9366",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "Q群",
+      "url": "https://qm.qq.com/q/Myl5DWK5CE",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃.bin",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmb10p.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmb10p.bin",
+      "versionCode": 0
+    },
+    "xmb9": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmb9.bin",
+      "versionCode": 0
+    },
+    "xmrw5": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmrw5.bin",
+      "versionCode": 0
+    },
+    "xmrw5xring": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmrw5.bin",
+      "versionCode": 0
+    },
+    "xmws441": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmws441.bin",
+      "versionCode": 0
+    },
+    "xmws4xring": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmws441.bin",
+      "versionCode": 0
+    },
+    "xmws4": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmws441.bin",
+      "versionCode": 0
+    },
+    "xmws3": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmws441.bin",
+      "versionCode": 0
+    },
+    "xmws541": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmws541.bin",
+      "versionCode": 0
+    },
+    "xmws5": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmws541.bin",
+      "versionCode": 0
+    },
+    "xmrw6": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃-xmrw5.bin",
+      "versionCode": 0
+    },
+    "xmb11nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃.bin",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/小宠樱桃.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
