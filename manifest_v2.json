@@ -6,9 +6,12 @@
     "description": "小宠校园一天发生的趣事很多，恰好今天小宠正在洗樱桃。突然！脚底一滑。。。 后来这张照片被打印出来收藏进了手册了，真算是一份难忘的回忆呀。如果你也喜欢小宠，不妨多多体验小宠校园吧！更多精彩的故事正在发生。",
     "preview": [
       "media/download.png",
-      "media/预览.png"
+      "media/预览.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png"
     ],
-    "icon": "media/download.png",
+    "icon": "media/1.png",
     "cover": "media/download.png",
     "author": [
       {
